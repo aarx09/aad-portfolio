@@ -271,9 +271,20 @@ function Skills() {
 
 // ─── Projects ─────────────────────────────────────────────────────────────────
 const PROJECTS = [
-  { id: 1, title: 'Neural Interface', tags: ['React', 'AI', 'Appwrite'], desc: 'A real-time AI-powered dashboard that transforms raw data into actionable insights.', status: 'Live' },
-  { id: 2, title: 'Phantom OS', tags: ['Next.js', 'Framer', 'GSAP'], desc: 'A cinematic personal OS-style portfolio experiment with custom cursor and 3D scenes.', status: 'WIP' },
-  { id: 3, title: 'AutoPilot CRM', tags: ['Automation', 'N8N', 'AI'], desc: 'A fully automated CRM engine that handles outreach, follow-ups, and lead scoring.', status: 'Live' },
+  {
+    id: 1,
+    title: "Face Recognition System",
+    tags: ["Python", "OpenCV", "DeepFace"],
+    desc: "Recognizes registered faces from a webcam feed using Python and DeepFace.",
+    status: "LIVE",
+  },
+  {
+    id: 2,
+    title: "Fake News Detector",
+    tags: ["Machine Learning", "Text Classification"],
+    desc: "Analyzes news text and predicts whether it is likely real or fake.",
+    status: "LIVE",
+  },
 ];
 const statusColor = { Live: '#27AE60', WIP: 'var(--red)', Beta: '#F39C12' };
 
